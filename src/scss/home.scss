@@ -1,0 +1,78 @@
+
+.home {
+    background-image: url(../img/mountains.jpg);
+    width: 100%;
+    min-height: 600px;
+   
+    display: flex;
+    align-items: center;
+}
+.home__container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 120px 20px 60px;
+   text-align: center;
+}
+.home__text {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+.home h1{
+    color: white;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap:wrap ;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.form__item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-width: 150px;
+}
+.form__item label{
+    font-size: 14px;
+    color: black;
+    font-weight: 500;
+}
+.form__item input, .form__item select{
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+}
+
+ 
+ .home__button{
+    display: block;
+    margin: 25px auto 0;
+    padding: 15px 30px;
+   background-color:rgb(122, 11, 89);
+    color:white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+   
+ }
+ .home__button:hover{
+    background: rgb(53, 8, 27);
+ }
+

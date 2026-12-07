@@ -1,0 +1,30 @@
+.trew {
+  width: 100%;
+  overflow: hidden;
+}
+
+.trew__line {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: nowrap;
+      flex-wrap: nowrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 12px;
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+  padding: 12px 0;
+  border-top: 1px solid grey;
+  border-bottom: 1px solid grey;
+}
+
+.trew__line p {
+  margin: 0;
+  white-space: nowrap;
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
